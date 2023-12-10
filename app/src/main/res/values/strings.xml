@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">Nicole_Assignment4</string>
+    <string name="nav_tra_title">TRAFALGAR</string>
+    <string name="tra">Trafalgar</string>
+    <string name="back_button">Back</string>
+    <string name="dav">Davis</string>
+    <string name="hmc">Hmc</string>
+    <string name="nav_hmc_title">HMC</string>
+    <string name="nav_dav_title">DAVIS</string>
+
 </resources>
