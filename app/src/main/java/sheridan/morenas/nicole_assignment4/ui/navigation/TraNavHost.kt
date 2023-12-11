@@ -19,22 +19,19 @@ fun TraNavHost(navController: NavHostController) {
         composable(route = TraDestination.route) {
             val viewModel: TraViewModel = hiltViewModel()
             TraScreen(
-                viewModel = viewModel,
-                onTabPressed = tabNavigate(navController),
+                viewModel = viewModel, onTabPressed = tabNavigate(navController),
             )
         }
         composable(route = HmcDestination.route) {
             val viewModel: HmcViewModel = hiltViewModel()
             HmcScreen(
-                viewModel = viewModel,
-                onTabPressed = tabNavigate(navController),
+                viewModel = viewModel, onTabPressed = tabNavigate(navController),
             )
         }
         composable(route = DavDestination.route) {
             val viewModel: DavViewModel = hiltViewModel()
             DavScreen(
-                viewModel = viewModel,
-                onTabPressed = tabNavigate(navController),
+                viewModel = viewModel, onTabPressed = tabNavigate(navController),
             )
         }
     }

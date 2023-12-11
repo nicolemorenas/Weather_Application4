@@ -4,9 +4,7 @@ import sheridan.morenas.nicole_assignment4.R
 import sheridan.morenas.nicole_assignment4.ui.navigation.TraDestination
 
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Place
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -33,17 +31,17 @@ fun WeatherBottomBar(
     val navigationItemContentList = listOf(
         NavigationItemContent(
             route = TraDestination.route,
-            icon = Icons.Default.Home,
+            icon = Icons.Default.Place,
             text = stringResource(id = R.string.tra)
         ),
         NavigationItemContent(
             route = DavDestination.route,
-            icon = Icons.Default.List,
+            icon = Icons.Default.Place,
             text = stringResource(id = R.string.dav)
         ),
         NavigationItemContent(
             route = HmcDestination.route,
-            icon = Icons.Default.Settings,
+            icon = Icons.Default.Place,
             text = stringResource(id = R.string.hmc)
         )
     )
